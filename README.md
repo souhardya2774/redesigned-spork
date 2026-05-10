@@ -16,22 +16,32 @@ A comprehensive Node.js API system for managing school data, built with Express.
 school-management-api/
 ├── src/
 │   ├── config/
-│   │   └── database.js        # Database configuration
+│   │   ├── database.js        # Database 
+|   |   |
+│   │   └── index.js           # Configuration 
 │   ├── routes/
-│   │   └── schoolRoutes.js    # School API endpoints
+│   │   └── schoolRoutes.js    # School API 
 │   └── utils/
-│       └── utils.js           # Utility functions (validation, distance calculation)
+│       ├── utils.js           # Utility functions 
+|       |
+│       └── index.js           # Utils exports
 ├── scripts/
-│   └── setupDatabase.js       # Database initialization script
+│   └── setupDatabase.js       # Database 
+|
 ├── docs/
 │   └── examples.js            # Usage examples
+|
 ├── server.js                  # Main server file
-├── package.json               # Project dependencies
-├── .env                       # Environment configuration
-├── .env.example               # Environment configuration template
+|
+├── package.json               # Project 
+|
+├── .env.example               # Example Environment 
+|
 ├── .gitignore                 # Git ignore rules
-├── README.md                  # Project documentation
-└── ca.pem                     # SSL certificate (for Aiven MySQL)
+|
+├── README.md                  # Project 
+|
+└── ca.pem (for Aiven MySQL)   # SSL certificate 
 ```
 
 ## Prerequisites
